@@ -1,0 +1,10 @@
+node_modules/
+dist/
+server/data/*.sqlite3
+server/data/*.sqlite3-shm
+server/data/*.sqlite3-wal
+server/data/db.json
+.DS_Store
+*.log
+.sixth/skills
+.sixth

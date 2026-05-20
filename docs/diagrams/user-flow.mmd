@@ -1,0 +1,14 @@
+flowchart TD
+    A[Открыть сайт] --> B[GET /api/pet]
+    B -->|успех| C[Отрисовать статы и 3D-сцену]
+    B -->|ошибка сети| E["Тост: «Не удалось связаться с питомцем»"]
+    C --> D{Выбор действия}
+    D -->|Кормить| F[POST /pet/action feed]
+    D -->|Погладить| G[POST /pet/action pet]
+    D -->|Играть| H[POST /pet/action play]
+    D -->|Сбросить| I[POST /pet/reset]
+    F --> J[Обновить статы]
+    G --> J
+    H --> J
+    I --> J
+    J --> D

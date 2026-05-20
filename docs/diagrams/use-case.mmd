@@ -1,0 +1,20 @@
+flowchart LR
+    Player([Игрок])
+    System([Система])
+    UC1((Посмотреть статы))
+    UC2((Покормить))
+    UC3((Погладить))
+    UC4((Поиграть))
+    UC5((Сбросить питомца))
+    UC6((Вращать 3D-сцену))
+    UC7((Авто-голодание))
+    UC8((Падение статов при голоде))
+
+    Player --> UC1
+    Player --> UC2
+    Player --> UC3
+    Player --> UC4
+    Player --> UC5
+    Player --> UC6
+    System --> UC7
+    UC7 -. include .-> UC8

@@ -1,0 +1,18 @@
+flowchart LR
+    User([Игрок])
+    subgraph Client["Клиент (Vite, Three.js)"]
+      UI["index.html / CSS"]
+      JS["main.js — 3D-сцена, UI, fetch"]
+    end
+    subgraph Server["Сервер (Express)"]
+      API["routes/pet.js, routes/auth.js"]
+      DB[("SQLite3 / better-sqlite3")]
+    end
+
+    User --> UI
+    UI --> JS
+    JS -->|fetch /api/...| API
+    API --> DB
+    DB --> API
+    API -->|JSON| JS
+    JS --> UI

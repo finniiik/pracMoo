@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>логин тамагочи муми</title>
+  <style>
+    body {
+      margin: 0; min-height: 100vh;
+      display: flex; align-items: center; justify-content: center;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #87ceeb 0%, #c8a2c8 100%);
+    }
+    .card {
+      background: rgba(255,255,255,0.85);
+      backdrop-filter: blur(10px);
+      padding: 36px 32px;
+      border-radius: 20px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.18);
+      width: min(380px, 92vw);
+      box-sizing: border-box;
+      text-align: center;
+    }
+    h1 { margin: 0 0 8px; font-size: 24px; color: #2c3e50; }
+    p  { margin: 0 0 22px; color: #555; font-size: 14px; }
+    input {
+      width: 100%; padding: 14px 16px; font-size: 16px;
+      border: 2px solid #ddd; border-radius: 12px; outline: none;
+      box-sizing: border-box; transition: border-color 0.2s;
+    }
+    input:focus { border-color: #6ba3c8; }
+    button {
+      margin-top: 14px; width: 100%; padding: 14px;
+      font-size: 16px; font-weight: 600;
+      border: none; border-radius: 12px; cursor: pointer;
+      background: #2c3e50; color: #fff;
+      transition: background 0.2s, transform 0.1s;
+    }
+    button:hover { background: #1a2733; }
+    button:active { transform: scale(0.98); }
+    button:disabled { opacity: 0.6; cursor: not-allowed; }
+    .err {
+      margin-top: 12px; color: #c0392b; font-size: 13px; min-height: 18px;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>муми-тролль</h1>
+    <p>введите никнейм, чтобы войти или создать нового питомца</p>
+    <form id="loginForm" autocomplete="off">
+      <input id="nickname" name="nickname" type="text" placeholder="ваш ник"
+             maxlength="24" required autofocus />
+      <button type="submit" id="submitBtn">войти</button>
+      <div class="err" id="err" role="alert"></div>
+    </form>
+  </main>
+  <script type="module" src="/login.js"></script>
+</body>
+</html>

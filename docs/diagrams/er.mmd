@@ -1,0 +1,34 @@
+erDiagram
+    PET ||--|| PET_STATE : "1:1"
+    PET ||--o{ ACTION_LOG : "1:M"
+    ACTION_TYPE ||--o{ ACTION_LOG : "1:M"
+
+    PET {
+        INTEGER id PK
+        TEXT    name
+        TEXT    created_at
+        INTEGER is_active
+    }
+    PET_STATE {
+        INTEGER pet_id PK,FK
+        INTEGER health
+        INTEGER happiness
+        INTEGER hunger
+        TEXT    updated_at
+    }
+    ACTION_TYPE {
+        TEXT    code PK
+        TEXT    title
+        INTEGER delta_health
+        INTEGER delta_happiness
+        INTEGER delta_hunger
+    }
+    ACTION_LOG {
+        INTEGER id PK
+        INTEGER pet_id FK
+        TEXT    action_code FK
+        INTEGER state_health
+        INTEGER state_happiness
+        INTEGER state_hunger
+        TEXT    at
+    }
