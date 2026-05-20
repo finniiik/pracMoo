@@ -28,6 +28,7 @@
 19. [Примеры использования](#примеры-использования)
 20. [Возможные ошибки](#возможные-ошибки)
 21. [Тестирование](#тестирование)
+22. [Макет](#макет)
 
 
 ---
@@ -386,3 +387,5 @@ flowchart TD
 4. `curl -X POST http://localhost:3000/api/pet/reset` → `{ pet: 100/100/0 }`.
 5. Прогон SQL: `sqlite3 -header -column database/moomin.db < database/queries.sql`.
 
+## Макет
+макет - https://www.figma.com/design/F76EJ8cHUX0ojIKmkgxKVb/тамагочи?node-id=0-1&p=f&t=tQXZHcAxYkOv6dDw-0
